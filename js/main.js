@@ -26,33 +26,55 @@ function toggleMobileMenu(forceState) {
  * Compiles Contact Enquiry Form fields into a pre-filled mailto: redirect
  * and displays the on-page acknowledgement banner.
  */
-function handleEnquirySubmit(event) {
+async function handleEnquirySubmit(event) {
   event.preventDefault();
 
-  const recipient = 'danialsyamim.law@gmail.com';
+  const form = document.getElementById('legal-enquiry-form');
+  const confirmation = document.getElementById('enquiry-confirmation');
+  const submitBtn = form.querySelector('button[type="submit"]');
+  const originalBtnText = submitBtn.textContent;
+
   const name = document.getElementById('enquiry-name').value.trim();
   const email = document.getElementById('enquiry-email').value.trim();
   const phone = document.getElementById('enquiry-phone').value.trim();
   const subjectCategory = document.getElementById('enquiry-subject').value;
   const message = document.getElementById('enquiry-message').value.trim();
 
-  const subject = encodeURIComponent(`${subjectCategory} — ${name}`);
-  const body = encodeURIComponent(
-    `Full Name: ${name}\n` +
-    `Email Address: ${email}\n` +
-    `Telephone: ${phone}\n` +
-    `Subject: ${subjectCategory}\n\n` +
-    `Message:\n${message}`
-  );
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Transmitting...';
 
-  window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
+  try {
+    const response = await fetch('https://formsubmit.co/ajax/danialsyamim.law@gmail.com', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Accept': 'application/json'
+      },
+      body: JSON.stringify({
+        name: name,
+        email: email,
+        telephone: phone,
+        category: subjectCategory,
+        _subject: `${subjectCategory} — ${name}`,
+        message: message
+      })
+    });
 
-  const form = document.getElementById('legal-enquiry-form');
-  const confirmation = document.getElementById('enquiry-confirmation');
+    const result = await response.json();
 
-  form.classList.add('hidden');
-  confirmation.classList.remove('hidden');
-  confirmation.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    if (response.ok && result.success) {
+      form.classList.add('hidden');
+      confirmation.classList.remove('hidden');
+      confirmation.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    } else {
+      throw new Error(result.message || 'Submission failed');
+    }
+  } catch (error) {
+    alert('Unable to transmit enquiry right now. Please email danialsyamim.law@gmail.com directly.');
+  } finally {
+    submitBtn.disabled = false;
+    submitBtn.textContent = originalBtnText;
+  }
 }
 
 /**
