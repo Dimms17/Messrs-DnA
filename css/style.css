@@ -92,24 +92,24 @@ h1, h2, h3, h4, .font-editorial {
 
 .banner-our-firm {
   background-image:
-    linear-gradient(rgba(250, 249, 246, 0.85), rgba(250, 249, 246, 0.92)),
-    url("../assets/images/our_firm.PNG");
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.92)),
+    url("../assets/images/Our\ Firm.PNG");
 }
 
 .banner-practice-areas {
   background-image:
-    linear-gradient(rgba(250, 249, 246, 0.85), rgba(250, 249, 246, 0.92)),
-    url("../assets/images/practice_areas.PNG");
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.92)),
+    url("../assets/images/Practice\ Area.PNG");
 }
 
 .banner-our-people {
   background-image:
-    linear-gradient(rgba(250, 249, 246, 0.85), rgba(250, 249, 246, 0.92)),
-    url("../assets/images/our_people.JPEG");
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.92)),
+    url("../assets/images/Our\ People.JPEG");
 }
 
 .banner-contact {
   background-image:
-    linear-gradient(rgba(250, 249, 246, 0.85), rgba(250, 249, 246, 0.92)),
-    url("../assets/images/contact.JPEG");
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.92)),
+    url("../assets/images/Contact\ Us.JPEG");
 }

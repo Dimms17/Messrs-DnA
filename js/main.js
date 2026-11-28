@@ -29,7 +29,7 @@ function toggleMobileMenu(forceState) {
 function handleEnquirySubmit(event) {
   event.preventDefault();
 
-  const recipient = 'danialanif.legal@gmail.com';
+  const recipient = 'danialsyamim.law@gmail.com';
   const name = document.getElementById('enquiry-name').value.trim();
   const email = document.getElementById('enquiry-email').value.trim();
   const phone = document.getElementById('enquiry-phone').value.trim();
