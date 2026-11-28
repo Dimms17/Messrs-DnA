@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Messrs. Danial &amp; Anif | Advocates &amp; Solicitors — Kuala Lumpur</title>
+  <meta name="description" content="Messrs. Danial &amp; Anif is an independent Kuala Lumpur law firm providing considered legal advice and committed representation in corporate, civil and criminal matters." />
+  <meta name="keywords" content="Messrs. Danial &amp; Anif, Advocates &amp; Solicitors, Kuala Lumpur Law Firm, Malaysian Lawyers, Corporate &amp; Commercial, Litigation &amp; Dispute Resolution, Criminal Defence" />
+  
+  <!-- Google Fonts: Cormorant Garamond & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#000000',
+            charcoal: '#292929',
+            gold: {
+              DEFAULT: '#B59A65',
+              dark: '#9C824F',
+              light: '#C8B284'
+            },
+            alabaster: '#FAF9F6',
+            hairline: '#E5E2DC'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Inter"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          },
+          letterSpacing: {
+            'widest-editorial': '0.26em',
+            'ultra-wide': '0.32em'
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="bg-white text-charcoal selection:bg-gold/20 selection:text-obsidian flex flex-col min-h-screen">
+
+  <!-- ===================================================================== -->
+  <!-- TOP NAVIGATION BAR (STICKY, ARCHITECTURAL HAIRLINE)                   -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-hairline">
+    <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-14">
+      <div class="flex items-center justify-between h-24 sm:h-28">
+        
+        <!-- Brand Lockup: Custom Interlocking DA Monogram + Wordmark -->
+        <a href="index.html" class="flex items-center gap-4 group focus:outline-none" aria-label="Messrs. Danial & Anif Home">
+          <!-- Crisp Inline SVG Recreating the Attached Interlocking DA Monogram -->
+          <svg class="w-11 h-11 sm:w-12 sm:h-12 flex-shrink-0 transition-transform duration-500 group-hover:scale-[1.02]" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DA Monogram">
+            <!-- Black Serif 'D' -->
+            <!-- Top serif bar -->
+            <path d="M18 17H49C75.5 17 91 34.5 91 58.5C91 81.2 76.8 97.5 53.5 99.8L55.2 95.8C73.5 92.2 82.8 77.5 82.8 58.5C82.8 37.2 70.5 20.5 47.5 20.5H31.5V96.5H41.5V99.5H18V96.5H24.5V20.5H18V17Z" fill="#000000"/>
+            <!-- Muted Antique Gold (#B59A65) Calligraphic / Serif 'A' -->
+            <path d="M65.8 14.5L97.5 96.5H104.5V99.5H80.5V96.5H88.2L77.6 68.5C73.5 84.5 62.5 99.8 48.2 99.8C38.4 99.8 32.5 93.2 32.5 83.2C32.5 69.5 44.2 57.5 62.2 46.5C57.5 48.8 52.8 51.8 48.8 54.8C47.6 55.7 46.2 54.8 46.8 53.2L62.6 14.5H65.8ZM64.2 21.8L51.4 51.2C56.5 47.6 62.4 44.2 68.2 41.4L70.2 37.2L64.2 21.8ZM71.6 41.2C51.2 52.4 38.2 65.2 38.2 81.2C38.2 89.8 42.8 95.6 50.2 95.6C62.2 95.6 72.5 81.2 76.2 63.8L71.6 41.2Z" fill="#B59A65"/>
+          </svg>
+
+          <!-- Typographic Wordmark -->
+          <div class="flex flex-col">
+            <span class="font-sans text-[9px] sm:text-[10px] font-medium tracking-ultra-wide text-gold uppercase leading-none mb-1">
+              Messrs.
+            </span>
+            <span class="font-sans text-sm sm:text-base font-semibold tracking-widest-editorial text-obsidian uppercase leading-tight">
+              DANIAL &amp; ANIF
+            </span>
+            <span class="font-sans text-[8px] sm:text-[9px] font-normal tracking-widest-editorial text-charcoal/75 uppercase leading-none mt-1">
+              Advocates &amp; Solicitors
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center space-x-10" aria-label="Primary Navigation">
+          <a href="index.html" data-nav="home" class="nav-item active font-sans text-xs uppercase tracking-[0.2em] text-obsidian font-medium hover:text-obsidian transition-colors">
+            Home
+          </a>
+          <a href="our-firm.html" data-nav="our-firm" class="nav-item font-sans text-xs uppercase tracking-[0.2em] text-charcoal hover:text-obsidian transition-colors">
+            Our Firm
+          </a>
+          <a href="expertise.html" data-nav="expertise" class="nav-item font-sans text-xs uppercase tracking-[0.2em] text-charcoal hover:text-obsidian transition-colors">
+            Expertise
+          </a>
+          <a href="our-people.html" data-nav="our-people" class="nav-item font-sans text-xs uppercase tracking-[0.2em] text-charcoal hover:text-obsidian transition-colors">
+            Our People
+          </a>
+          <a href="contact.html" data-nav="contact" class="nav-item font-sans text-xs uppercase tracking-[0.2em] text-charcoal hover:text-obsidian transition-colors">
+            Contact
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-btn" type="button" onclick="toggleMobileMenu()" class="lg:hidden p-3 -mr-3 text-obsidian focus:outline-none" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open Navigation Menu">
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.25" viewBox="0 0 24 24">
+            <path stroke-linecap="square" d="M3 7h18M3 12h18M3 17h18" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="1.25" viewBox="0 0 24 24">
+            <path stroke-linecap="square" d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-drawer" class="hidden lg:hidden bg-white border-t border-hairline">
+      <div class="px-6 py-8 space-y-6 flex flex-col">
+        <a href="index.html" data-mobile-nav="home" class="font-sans text-xs uppercase tracking-[0.24em] text-gold font-medium py-2 border-b border-hairline/60">
+          Home
+        </a>
+        <a href="our-firm.html" data-mobile-nav="our-firm" class="font-sans text-xs uppercase tracking-[0.24em] text-charcoal py-2 border-b border-hairline/60">
+          Our Firm
+        </a>
+        <a href="expertise.html" data-mobile-nav="expertise" class="font-sans text-xs uppercase tracking-[0.24em] text-charcoal py-2 border-b border-hairline/60">
+          Expertise
+        </a>
+        <a href="our-people.html" data-mobile-nav="our-people" class="font-sans text-xs uppercase tracking-[0.24em] text-charcoal py-2 border-b border-hairline/60">
+          Our People
+        </a>
+        <a href="contact.html" data-mobile-nav="contact" class="font-sans text-xs uppercase tracking-[0.24em] text-charcoal py-2">
+          Contact
+        </a>
+        <div class="pt-4 border-t border-gold-hairline text-xs text-charcoal/70 font-light space-y-1">
+          <p class="uppercase tracking-widest text-[10px] text-gold">Kuala Lumpur Chambers</p>
+          <p>+60 14-234 3731 &bull; danialanif.legal@gmail.com</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN CONTENT CONTAINER                                                -->
+  <!-- ===================================================================== -->
+  <main class="flex-grow">
+
+    <!-- =================================================================== -->
+    <!-- PAGE 1: HOME                                                        -->
+    <!-- =================================================================== -->
+    <section id="page-home" aria-label="Home">
+      
+      <!-- Hero Section: Classic Editorial Framed Architecture -->
+      <div class="bg-alabaster border-b border-hairline">
+        <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-14 py-16 sm:py-24 lg:py-28">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            
+            <!-- Left Column: Typography & Institutional Identity -->
+            <div class="lg:col-span-7 space-y-8">
+              <div class="inline-flex items-center space-x-3">
+                <span class="w-8 h-[1px] bg-gold"></span>
+                <span class="font-sans text-[11px] uppercase tracking-ultra-wide text-gold font-medium">
+                  Messrs. Danial &amp; Anif &mdash; Kuala Lumpur
+                </span>
+              </div>
+
+              <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.5rem] font-normal text-obsidian leading-[1.12] tracking-tight">
+                Principled Counsel.<br />
+                <span class="italic font-normal text-charcoal">Resolute Representation.</span>
+              </h1>
+
+              <p class="font-sans text-base sm:text-[17px] font-light text-charcoal/90 leading-[1.85] max-w-2xl">
+                An independent Kuala Lumpur law firm providing considered legal advice and committed representation in corporate, civil and criminal matters.
+              </p>
+
+              <!-- Primary & Secondary Actions -->
+              <div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4 sm:gap-6">
+                <a href="expertise.html" class="px-8 py-4 bg-obsidian text-white font-sans text-xs uppercase tracking-[0.22em] border border-obsidian hover:bg-charcoal hover:border-charcoal transition-colors duration-300 text-center">
+                  Our Expertise
+                </a>
+                <a href="contact.html" class="px-8 py-4 bg-transparent text-obsidian font-sans text-xs uppercase tracking-[0.22em] border border-obsidian/40 hover:border-gold hover:text-obsidian transition-colors duration-300 text-center">
+                  Contact Us
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Framed Heritage Architecture & Monogram Crest -->
+            <div class="lg:col-span-5">
+              <div class="relative p-3 sm:p-4 bg-white border border-gold-hairline shadow-[0_12px_36px_rgba(0,0,0,0.03)] heritage-frame">
+                <div class="relative overflow-hidden aspect-[4/5] bg-charcoal">
+                  <img 
+                    src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1000&q=85" 
+                    onerror="this.src='https://placehold.co/800x1000/292929/B59A65?text=Classical+Stone+Columns'"
+                    alt="Classical architectural stone colonnade" 
+                    class="w-full h-full object-cover heritage-photo opacity-90"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-obsidian/55 via-transparent to-obsidian/10"></div>
+                  
+                  <!-- Subtle Institutional Caption Plate -->
+                  <div class="absolute bottom-5 left-5 right-5 border-t border-white/30 pt-3 flex items-center justify-between text-white/90">
+                    <span class="font-sans text-[10px] uppercase tracking-[0.24em]">Advocates &amp; Solicitors</span>
+                    <span class="font-serif italic text-sm text-gold-light">Kuala Lumpur</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Introduction Section: A Practice Founded on Principle -->
+      <div class="bg-white py-20 sm:py-28 border-b border-hairline">
+        <div class="max-w-4xl mx-auto px-6 sm:px-10 text-center">
+          <!-- Centered Monogram Emblem -->
+          <div class="flex justify-center mb-8">
+            <svg class="w-12 h-12" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M18 17H49C75.5 17 91 34.5 91 58.5C91 81.2 76.8 97.5 53.5 99.8L55.2 95.8C73.5 92.2 82.8 77.5 82.8 58.5C82.8 37.2 70.5 20.5 47.5 20.5H31.5V96.5H41.5V99.5H18V96.5H24.5V20.5H18V17Z" fill="#000000"/>
+              <path d="M65.8 14.5L97.5 96.5H104.5V99.5H80.5V96.5H88.2L77.6 68.5C73.5 84.5 62.5 99.8 48.2 99.8C38.4 99.8 32.5 93.2 32.5 83.2C32.5 69.5 44.2 57.5 62.2 46.5C57.5 48.8 52.8 51.8 48.8 54.8C47.6 55.7 46.2 54.8 46.8 53.2L62.6 14.5H65.8ZM64.2 21.8L51.4 51.2C56.5 47.6 62.4 44.2 68.2 41.4L70.2 37.2L64.2 21.8ZM71.6 41.2C51.2 52.4 38.2 65.2 38.2 81.2C38.2 89.8 42.8 95.6 50.2 95.6C62.2 95.6 72.5 81.2 76.2 63.8L71.6 41.2Z" fill="#B59A65"/>
+            </svg>
+          </div>
+
+          <p class="font-sans text-[11px] uppercase tracking-ultra-wide text-gold mb-4">
+            The Chambers
+          </p>
+          <h2 class="font-serif text-3xl sm:text-4xl lg:text-[2.75rem] font-normal text-obsidian leading-tight mb-8">
+            A Practice Founded on Principle
+          </h2>
+          <div class="w-14 h-[1px] bg-gold mx-auto mb-8"></div>
+          <p class="font-sans text-base sm:text-lg font-light text-charcoal leading-[1.95]">
+            At Messrs. Danial &amp; Anif, we approach every matter with careful judgment, professional integrity and a clear understanding of our clients’ objectives. Our practice combines commercial insight with determined legal representation.
+          </p>
+        </div>
+      </div>
+
+      <!-- Expertise Preview: 3-Column Architectural Grid -->
+      <div class="bg-alabaster py-20 sm:py-28 border-b border-hairline">
+        <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-14">
+          <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 pb-6 border-b border-hairline">
+            <div>
+              <p class="font-sans text-[11px] uppercase tracking-ultra-wide text-gold mb-3">
+                Areas of Practice
+              </p>
+              <h2 class="font-serif text-3xl sm:text-4xl font-normal text-obsidian">
+                Core Legal Disciplines
+              </h2>
+            </div>
+            <a href="expertise.html" class="mt-4 md:mt-0 inline-flex items-center space-x-3 font-sans text-xs uppercase tracking-[0.2em] text-obsidian hover:text-gold transition-colors self-start md:self-auto">
+              <span>View Full Practice Scope</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 border-t border-l border-hairline bg-white">
+            
+            <!-- Pillar I: Corporate & Commercial -->
+            <article class="p-8 sm:p-10 lg:p-12 border-r border-b border-hairline flex flex-col justify-between group hover:bg-alabaster/60 transition-colors duration-300">
+              <div>
+                <span class="font-serif italic text-lg text-gold block mb-5">I.</span>
+                <h3 class="font-serif text-2xl sm:text-[1.65rem] text-obsidian font-normal mb-4 leading-snug">
+                  Corporate &amp; Commercial
+                </h3>
+                <div class="w-8 h-[1px] bg-gold/60 mb-6"></div>
+                <p class="font-sans text-sm font-light text-charcoal/90 leading-[1.85] mb-8">
+                  Drafting, reviewing and negotiating commercial agreements, together with corporate advisory services addressing contractual, operational and business considerations.
+                </p>
+              </div>
+              <a href="expertise.html" class="inline-flex items-center space-x-2 font-sans text-[11px] uppercase tracking-[0.22em] text-obsidian group-hover:text-gold transition-colors pt-4 border-t border-hairline/70">
+                <span>Examine Practice</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
+
+            <!-- Pillar II: Litigation & Dispute Resolution -->
+            <article class="p-8 sm:p-10 lg:p-12 border-r border-b border-hairline flex flex-col justify-between group hover:bg-alabaster/60 transition-colors duration-300">
+              <div>
+                <span class="font-serif italic text-lg text-gold block mb-5">II.</span>
+                <h3 class="font-serif text-2xl sm:text-[1.65rem] text-obsidian font-normal mb-4 leading-snug">
+                  Litigation &amp; Dispute Resolution
+                </h3>
+                <div class="w-8 h-[1px] bg-gold/60 mb-6"></div>
+                <p class="font-sans text-sm font-light text-charcoal/90 leading-[1.85] mb-8">
+                  Representation in corporate and civil disputes, including shareholder and company disputes, contractual breaches, tortious claims and related proceedings.
+                </p>
+              </div>
+              <a href="expertise.html" class="inline-flex items-center space-x-2 font-sans text-[11px] uppercase tracking-[0.22em] text-obsidian group-hover:text-gold transition-colors pt-4 border-t border-hairline/70">
+                <span>Examine Practice</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
+
+            <!-- Pillar III: Criminal Defence -->
+            <article class="p-8 sm:p-10 lg:p-12 border-r border-b border-hairline flex flex-col justify-between group hover:bg-alabaster/60 transition-colors duration-300">
+              <div>
+                <span class="font-serif italic text-lg text-gold block mb-5">III.</span>
+                <h3 class="font-serif text-2xl sm:text-[1.65rem] text-obsidian font-normal mb-4 leading-snug">
+                  Criminal Defence
+                </h3>
+                <div class="w-8 h-[1px] bg-gold/60 mb-6"></div>
+                <p class="font-sans text-sm font-light text-charcoal/90 leading-[1.85] mb-8">
+                  Legal advice and representation in criminal investigations, prosecutions and related court proceedings, with due regard to procedural safeguards and the rights of the accused.
+                </p>
+              </div>
+              <a href="expertise.html" class="inline-flex items-center space-x-2 font-sans text-[11px] uppercase tracking-[0.22em] text-obsidian group-hover:text-gold transition-colors pt-4 border-t border-hairline/70">
+                <span>Examine Practice</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Closing Statement Band: Charcoal Architectural Band -->
+      <div class="bg-charcoal text-white py-20 sm:py-24 px-6 sm:px-10">
+        <div class="max-w-4xl mx-auto text-center">
+          <div class="w-16 h-[1px] bg-gold mx-auto mb-8"></div>
+          <blockquote class="font-serif text-3xl sm:text-4xl lg:text-[2.85rem] font-normal tracking-wide text-white leading-snug">
+            “Measured in Advice. <span class="italic text-gold-light">Resolute in Action.</span>”
+          </blockquote>
+          <div class="w-16 h-[1px] bg-gold mx-auto mt-8"></div>
+          <p class="font-sans text-[11px] uppercase tracking-ultra-wide text-white/60 mt-6">
+            Messrs. Danial &amp; Anif &bull; Kuala Lumpur
+          </p>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- CONSISTENT INSTITUTIONAL FOOTER                                       -->
+  <!-- ===================================================================== -->
+  <footer class="bg-obsidian text-white border-t border-gold-hairline">
+    <div class="max-w-7xl mx-auto px-6 sm:px-10 lg:px-14 py-16 sm:py-20">
+      
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-12 pb-14 border-b border-white/15">
+        
+        <!-- Firm Identity & Monogram -->
+        <div class="md:col-span-5 space-y-5">
+          <div class="flex items-center space-x-4">
+            <!-- Monogram Adapted for Dark Background (White 'D' + Antique Gold 'A') -->
+            <svg class="w-11 h-11 flex-shrink-0" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M18 17H49C75.5 17 91 34.5 91 58.5C91 81.2 76.8 97.5 53.5 99.8L55.2 95.8C73.5 92.2 82.8 77.5 82.8 58.5C82.8 37.2 70.5 20.5 47.5 20.5H31.5V96.5H41.5V99.5H18V96.5H24.5V20.5H18V17Z" fill="#FFFFFF"/>
+              <path d="M65.8 14.5L97.5 96.5H104.5V99.5H80.5V96.5H88.2L77.6 68.5C73.5 84.5 62.5 99.8 48.2 99.8C38.4 99.8 32.5 93.2 32.5 83.2C32.5 69.5 44.2 57.5 62.2 46.5C57.5 48.8 52.8 51.8 48.8 54.8C47.6 55.7 46.2 54.8 46.8 53.2L62.6 14.5H65.8ZM64.2 21.8L51.4 51.2C56.5 47.6 62.4 44.2 68.2 41.4L70.2 37.2L64.2 21.8ZM71.6 41.2C51.2 52.4 38.2 65.2 38.2 81.2C38.2 89.8 42.8 95.6 50.2 95.6C62.2 95.6 72.5 81.2 76.2 63.8L71.6 41.2Z" fill="#B59A65"/>
+            </svg>
+            <div>
+              <p class="font-sans text-sm font-semibold tracking-widest-editorial text-white uppercase">
+                MESSRS. DANIAL &amp; ANIF
+              </p>
+              <p class="font-sans text-[11px] tracking-[0.18em] text-gold uppercase mt-1">
+                Advocates &amp; Solicitors | Kuala Lumpur, Malaysia
+              </p>
+            </div>
+          </div>
+          <p class="font-serif italic text-lg text-white/75 pt-2">
+            Principled Counsel. Resolute Representation.
+          </p>
+        </div>
+
+        <!-- Navigation Links -->
+        <div class="md:col-span-3 space-y-4">
+          <h3 class="font-sans text-[10px] uppercase tracking-ultra-wide text-gold">
+            Navigation
+          </h3>
+          <ul class="space-y-2.5 font-sans text-xs tracking-[0.16em] uppercase text-white/80">
+            <li><a href="index.html" class="hover:text-gold transition-colors">Home</a></li>
+            <li><a href="our-firm.html" class="hover:text-gold transition-colors">Our Firm</a></li>
+            <li><a href="expertise.html" class="hover:text-gold transition-colors">Expertise</a></li>
+            <li><a href="our-people.html" class="hover:text-gold transition-colors">Our People</a></li>
+            <li><a href="contact.html" class="hover:text-gold transition-colors">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="md:col-span-4 space-y-4">
+          <h3 class="font-sans text-[10px] uppercase tracking-ultra-wide text-gold">
+            Chambers
+          </h3>
+          <address class="not-italic font-sans text-xs font-light text-white/80 leading-[1.9]">
+            Suite B-3A-13, Gateway Kiaramas Corporate Suites,<br />
+            No. 1, Jalan Desa Kiara, Bukit Kiara,<br />
+            50480 Kuala Lumpur, Malaysia.
+          </address>
+          <div class="font-sans text-xs font-light text-white/80 space-y-1 pt-1">
+            <p>
+              Tel: <a href="tel:+60142343731" class="hover:text-gold transition-colors">+60 14-234 3731</a> / <a href="tel:+60104225460" class="hover:text-gold transition-colors">+60 10-422 5460</a>
+            </p>
+            <p>
+              Email: <a href="mailto:danialanif.legal@gmail.com" class="hover:text-gold transition-colors">danialanif.legal@gmail.com</a>
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Bar: Legal Notices & Copyright -->
+      <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs font-sans font-light text-white/60">
+        <p>&copy; 2026 Messrs. Danial &amp; Anif. All rights reserved.</p>
+        <div class="flex items-center space-x-6">
+          <button type="button" onclick="openLegalModal('privacy')" class="hover:text-gold transition-colors underline underline-offset-4 decoration-white/25">
+            Privacy Notice
+          </button>
+          <button type="button" onclick="openLegalModal('disclaimer')" class="hover:text-gold transition-colors underline underline-offset-4 decoration-white/25">
+            Legal Disclaimer
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- LEGAL MODALS (PRIVACY NOTICE & LEGAL DISCLAIMER)                      -->
+  <!-- ===================================================================== -->
+  <div id="legal-modal-backdrop" class="hidden fixed inset-0 z-50 bg-obsidian/70 backdrop-blur-[2px] flex items-center justify-center p-4 sm:p-6" onclick="closeLegalModal(event)">
+    <div class="bg-white border border-gold-hairline max-w-2xl w-full max-h-[85vh] overflow-y-auto p-8 sm:p-10 relative shadow-2xl" onclick="event.stopPropagation()">
+      <button type="button" onclick="closeLegalModal()" class="absolute top-6 right-6 p-2 text-charcoal hover:text-obsidian focus:outline-none" aria-label="Close Notice">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+          <path stroke-linecap="square" d="M6 6l12 12M18 6L6 18" />
+        </svg>
+      </button>
+
+      <!-- Privacy Notice Content -->
+      <div id="modal-content-privacy" class="hidden space-y-5">
+        <p class="font-sans text-[10px] uppercase tracking-ultra-wide text-gold">
+          Personal Data Protection Act 2010
+        </p>
+        <h2 class="font-serif text-3xl text-obsidian font-normal">
+          Privacy Notice
+        </h2>
+        <div class="w-10 h-[1px] bg-gold"></div>
+        <div class="font-sans text-sm font-light text-charcoal space-y-4 leading-[1.85]">
+          <p>
+            Messrs. Danial &amp; Anif respects the privacy of individuals and is committed to protecting personal data in accordance with the Personal Data Protection Act 2010 of Malaysia (“PDPA”).
+          </p>
+          <p>
+            <strong class="font-medium text-obsidian">1. Collection and Purpose:</strong> Personal data voluntarily provided to the Firm through this website, electronic mail, or telephone (including your name, contact details, and the nature of your enquiry) is processed for the purposes of responding to your communications, conducting conflict-of-interest checks, administering appointments, and fulfilling statutory or regulatory obligations.
+          </p>
+          <p>
+            <strong class="font-medium text-obsidian">2. Confidentiality and Disclosure:</strong> Personal data is held in strict confidence and is not sold or disclosed to third parties except where required by law, court order, regulatory authorities, or with your explicit consent.
+          </p>
+          <p>
+            <strong class="font-medium text-obsidian">3. Access and Correction:</strong> You may request access to or correction of your personal data held by the Firm by contacting our chambers at <a href="mailto:danialanif.legal@gmail.com" class="text-obsidian underline decoration-gold">danialanif.legal@gmail.com</a>.
+          </p>
+        </div>
+      </div>
+
+      <!-- Legal Disclaimer Content -->
+      <div id="modal-content-disclaimer" class="hidden space-y-5">
+        <p class="font-sans text-[10px] uppercase tracking-ultra-wide text-gold">
+          Terms of Use &amp; Regulatory Notice
+        </p>
+        <h2 class="font-serif text-3xl text-obsidian font-normal">
+          Legal Disclaimer
+        </h2>
+        <div class="w-10 h-[1px] bg-gold"></div>
+        <div class="font-sans text-sm font-light text-charcoal space-y-4 leading-[1.85]">
+          <p>
+            <strong class="font-medium text-obsidian">1. Informational Purpose Only:</strong> The materials presented on this website are provided by Messrs. Danial &amp; Anif solely for general informational purposes and do not constitute legal advice or a formal legal opinion on any specific matter.
+          </p>
+          <p>
+            <strong class="font-medium text-obsidian">2. No Solicitor-Client Relationship:</strong> Access to this website, or the transmission of an enquiry via this website or electronic mail, does not create a solicitor-client relationship between you and Messrs. Danial &amp; Anif. A solicitor-client relationship arises only upon formal acceptance of instructions and execution of a written letter of engagement following conflict checks.
+          </p>
+          <p>
+            <strong class="font-medium text-obsidian">3. Jurisdiction:</strong> Messrs. Danial &amp; Anif practises Malaysian law. The Partners of the Firm are admitted as Advocates and Solicitors of the High Court of Malaya.
+          </p>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-hairline flex justify-end">
+        <button type="button" onclick="closeLegalModal()" class="px-6 py-2.5 bg-obsidian text-white font-sans text-[11px] uppercase tracking-[0.2em] hover:bg-charcoal transition-colors">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Logic -->
+  <script src="js/main.js"></script>
+</body>
+</html>
