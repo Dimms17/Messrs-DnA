@@ -79,8 +79,37 @@ h1, h2, h3, h4, .font-editorial {
   background: #C8B284;
 }
 
-.hero-banner {
-  background-image: url("../assets/images/hero.webp");
+/* Per-Page Hero & Header Background Images */
+.banner-our-firm,
+.banner-practice-areas,
+.banner-our-people,
+.banner-contact {
   background-size: cover;
   background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+.banner-our-firm {
+  background-image:
+    linear-gradient(rgba(250, 249, 246, 0.85), rgba(250, 249, 246, 0.92)),
+    url("../assets/images/our_firm.PNG");
+}
+
+.banner-practice-areas {
+  background-image:
+    linear-gradient(rgba(250, 249, 246, 0.85), rgba(250, 249, 246, 0.92)),
+    url("../assets/images/practice_areas.PNG");
+}
+
+.banner-our-people {
+  background-image:
+    linear-gradient(rgba(250, 249, 246, 0.85), rgba(250, 249, 246, 0.92)),
+    url("../assets/images/our_people.JPEG");
+}
+
+.banner-contact {
+  background-image:
+    linear-gradient(rgba(250, 249, 246, 0.85), rgba(250, 249, 246, 0.92)),
+    url("../assets/images/contact.JPEG");
 }
