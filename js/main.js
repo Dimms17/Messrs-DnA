@@ -44,7 +44,7 @@ async function handleEnquirySubmit(event) {
   submitBtn.textContent = 'Transmitting...';
 
   try {
-    const response = await fetch('https://formsubmit.co/ajax/general@danialanif.com', {
+    const response = await fetch('https://formsubmit.co/ajax/6482160229c4f0c1ab2a55390b6b6609', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
