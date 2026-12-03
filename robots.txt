@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://danialanif.com/sitemap.xml
